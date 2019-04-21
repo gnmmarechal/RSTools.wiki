@@ -1,4 +1,4 @@
-# RSTools.OverlayStandardLog( string text )
-## returns void
+# Method
+## void RSTools.OverlayStandardLog( string text )
 
-Adds your text to [RSTools.OverlayStandardLog](RSTools.OverlayStandardLog)
+Adds your text to [RSTools.overlayLogQueue](RSTools.overlayLogQueue)
