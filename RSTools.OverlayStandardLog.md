@@ -1,4 +1,4 @@
 # Method
 ## void RSTools.OverlayStandardLog( string text )
 
-Adds your text to [RSTools.overlayLogQueue](RSTools.overlayLogQueue)
+Sends a string to [RSTools.overlayLogQueue](RSTools.overlayLogQueue). This string is > [Calling Class] : text
